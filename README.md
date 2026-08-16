@@ -73,4 +73,4 @@ I focus on understanding the underlying concepts and writing efficient, maintain
 
 ## Contact
 
-[LinkedIn]([(https://www.linkedin.com/in/yash-raj-809bb022a/)]) · [Email](mailto:yash9807370289@gmail.com) · [GitHub](https://github.com/YashrajG29)
+[LinkedIn](https://www.linkedin.com/in/yash-raj-809bb022a/) · [Email](mailto:yash9807370289@gmail.com) · [GitHub](https://github.com/YashrajG29)
