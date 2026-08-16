@@ -1,80 +1,85 @@
-# 👋 Hi, I'm Yash Raj
+# Yash Raj
 
-### 💻 Developer | Python | Java | DSA | AI/ML
+**MCA Student | Software Development | AI/ML**
 
-I'm a developer who enjoys building practical projects and solving programming problems.
+I am a Computer Science student interested in software development, problem solving, and data-driven applications. I enjoy building practical projects and strengthening my fundamentals through Data Structures & Algorithms.
 
-- 🐍 Working with Python
-- ☕ Learning Java & Object-Oriented Programming
-- 🧠 Practicing Data Structures & Algorithms
-- 🤖 Exploring AI/ML
-- 🚀 Building projects to improve my development skills
+Currently working with **Python, Java, C, SQL, and MongoDB**, while exploring **AI/ML and software development**.
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Skills
 
-### Languages
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-### Tools & Technologies
+**Databases**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
----
+**Libraries & Tools**
 
-## 🚀 Featured Projects
-
-### 🤖 AI-Based Military Intelligence & Threat Analysis Dashboard
-
-An interactive analytics dashboard built to analyze and visualize threat-related data.
-
-**Technologies:** Python • Pandas • Plotly • Streamlit • Machine Learning
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 📦 Inventory Management System
+## Selected Projects
 
-A software project designed to manage inventory and streamline product-related operations.
+### AI-Based Military Intelligence & Threat Analysis Dashboard
 
-**Focus:** Inventory management • Application development • Database concepts
+An interactive analytics application for exploring, visualizing, and analyzing threat-related data.
 
----
+**Technologies:** Python, Pandas, NumPy, Streamlit, Plotly, Machine Learning
 
-## 🧠 Data Structures & Algorithms
+[Repository](https://github.com/YashrajG29)
 
-Currently strengthening my problem-solving skills through DSA and competitive programming.
+### Inventory Management System
 
-**Topics I'm practicing:**
+An application focused on inventory management and database-driven operations.
 
-`Arrays` `Strings` `HashMap` `Stack` `Queue` `Linked List` `Binary Search` `Trees`
+**Technologies:** Python, SQL / MongoDB
 
----
-
-## 📈 What I'm Currently Working On
-
-- 🧠 Improving DSA and problem-solving skills
-- ☕ Strengthening Java fundamentals
-- 🐍 Building Python projects
-- 🤖 Exploring AI/ML
-- 🚀 Creating better real-world projects
+[Repository](https://github.com/YashrajG29)
 
 ---
 
-## 📫 Connect With Me
+## Problem Solving
 
-[![GitHub](https://img.shields.io/badge/GitHub-YashrajG29-181717?style=for-the-badge&logo=github)](https://github.com/YashrajG29)
+Currently strengthening my Data Structures & Algorithms fundamentals using Java.
+
+**Topics:** Arrays · Strings · Hashing · Stack · Queue · Linked List · Binary Search
+
+I focus on understanding the underlying concepts and writing efficient, maintainable solutions.
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+## Current Focus
+
+- Data Structures & Algorithms
+- Java and Object-Oriented Programming
+- Database Systems
+- AI/ML fundamentals
+- Building practical software projects
+
+---
+
+## GitHub
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YashrajG29&show_icons=true&hide_border=true&theme=default" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashrajG29&layout=compact&hide_border=true&theme=default" />
+</p>
+
+---
+
+## Contact
+
+[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL) · [GitHub](https://github.com/YashrajG29)
