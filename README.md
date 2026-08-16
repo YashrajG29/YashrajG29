@@ -74,12 +74,11 @@ I focus on understanding the underlying concepts and writing efficient, maintain
 ## GitHub
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YashrajG29&show_icons=true&hide_border=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashrajG29&layout=compact&hide_border=true&theme=default" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YashrajG29&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashrajG29&layout=compact&hide_border=true&langs_count=6" />
 </p>
-
 ---
 
 ## Contact
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL) · [GitHub](https://github.com/YashrajG29)
+[LinkedIn]([YOUR_LINKEDIN_UR](https://www.linkedin.com/in/yash-raj-809bb022a/)L) · [Email](mailto:yash9807370289@gmail.com) · [GitHub](https://github.com/YashrajG29)
